@@ -1,0 +1,12 @@
+{
+  "name": "spotbot-workspace",
+  "private": true,
+  "description": "SpotBot IoT Smart Parking — run scripts from spotbot app",
+  "scripts": {
+    "dev": "npm run dev --prefix ./spotbot",
+    "build": "npm run build --prefix ./spotbot",
+    "preview": "npm run preview --prefix ./spotbot",
+    "lint": "npm run lint --prefix ./spotbot",
+    "postinstall": "npm install --prefix ./spotbot"
+  }
+}

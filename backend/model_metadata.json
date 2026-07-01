@@ -1,0 +1,20 @@
+{
+  "model_name": "RandomForestRegressor",
+  "created_at_utc": "2026-07-01T06:02:12.236493+00:00",
+  "feature_count": 9,
+  "features": [
+    "day_of_week",
+    "hour",
+    "is_weekend",
+    "area_Area_A",
+    "area_Area_B",
+    "area_Area_C",
+    "area_Area_D",
+    "area_Area_E",
+    "area_Area_F"
+  ],
+  "metrics": {
+    "r2": 0.886646,
+    "mae": 7.644536
+  }
+}
